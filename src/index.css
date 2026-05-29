@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  color: aliceblue;
+  overflow-x: auto;
+}
